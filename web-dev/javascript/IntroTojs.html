@@ -5,17 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Intro to JavaScript</title>
     <style>
-        button {
-  background-color: blue;
+        /* button {
+  background-color: rgb(219, 246, 17);
   color: white;
   padding: 10px 20px;
+} */
+ #box {
+      width: 200px;
+      height: 200px;
+      background-color: lightgray;
+      border: 2px solid #333;
+      margin-bottom: 16px;
+      transition: background-color 0.2s ease;
+    }
+
+
+#first {
+    background-color: red;
+    height: 100px;
+    width: 100px;
 }
-    </style>
+#second {
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+}
+#third {
+    background-color: gray;
+    height: 100px;
+    width: 100px;
+}
+
+</style>
 </head>
 <body>
-    <h1 id="input">HELLOO🎃</h1>
+    <!-- <h1 id="input">HELLOO🎃</h1>
     <!-- <button onclick="alert('Button Clicked!')">CLICK ME</button> -->
-     <button onclick="document.getElementById('input').innerHTML = 'Button Clicked!';">CLICK ME</button>
-    <script src="script.js"></script>
+     <!-- <button onclick="document.getElementById('input').innerHTML = 'Button Clicked!';">CLICK ME</button>
+     <br>
+    <script src="script.js"></script> --> -->
+
+<br>
+<div id="box"></div>
+
+  <button id="first">Red</button>
+  <button id="second">Blue</button>
+  <button id="third">Default</button>
 </body>
 </html>
