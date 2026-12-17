@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Flexbox</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      width: 400px;
+      padding: 10px;
+      gap: 10px;
+      border: 2px solid #333;
+    }
+    .box {
+      width: calc(50% - 5px);
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #fff;
+      border-radius: 4px;
+    }
+    .col-left {
+      background-color: #3498db;
+    }
+    .col-right {
+      background-color: #e67e22;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box col-left">1</div>
+    <div class="box col-right">2</div>
+    <div class="box col-left">3</div>
+    <div class="box col-right">4</div>
+    <div class="box col-left">5</div>
+    <div class="box col-right">6</div>
+  </div>
+</body>
+</html>
